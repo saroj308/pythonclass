@@ -1,0 +1,12 @@
+[
+    {
+        "name": "saroj",
+        "department": "computer",
+        "salary": "100000"
+    },
+    {
+        "name": "manoj",
+        "department": "computer",
+        "salary": "25000"
+    }
+]
